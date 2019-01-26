@@ -23,8 +23,8 @@ After downloading the appropriate file do the following to unzip and de-tar the 
      Your current Cloud SDK version is: 231.0.0
      The latest available version is: 231.0.0
 
-     The Google Cloud SDK installer will now prompt you to update an rc file to bring the 
-     Google Cloud CLIs into your environment.
+     The Google Cloud SDK installer will now prompt you to update an rc file to 
+     bring the Google Cloud CLIs into your environment.
 
      Enter a path to an rc file to update, or leave blank to use 
      [/Users/esteban/.bash_profile]: 

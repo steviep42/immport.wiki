@@ -5,3 +5,4 @@ Everyone seems to be using Apple laptops so these instructions will related to A
 Make sure that you have Python installed on your laptop. This is typically installed by default. Some of the newer Macs have Python version 3 installed and if you have Anaconda or [Miniconda](https://conda.io/en/master/miniconda.html) installed and are managing Python that way these instructions should still apply. 
 
 
+[[https://github.com/steviep42/immport/blob/master/images/mac_64.png]]

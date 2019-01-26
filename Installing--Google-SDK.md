@@ -33,3 +33,21 @@ After downloading the appropriate file do the following to unzip and de-tar the 
 
 You could refer to the [Google Doc](https://cloud.google.com/sdk/docs/quickstart-macos) to see how to initialize your environment though I'll show you how mine looks. You already have access to the cloud resources since your id is already associated with the project. However, if you are like me then you might have several Google ids or are managing different projects. The good news is that if this is the case then you can easily switch between projects or ids. If you have just one Google id then it's really simple. 
 
+
+     $ gcloud init
+      Welcome! This command will take you through the configuration of gcloud.
+
+      Settings from your current configuration [immport] are:
+      compute:
+        region: us-east1
+        zone: us-east1-b
+      core:
+        account: wspem@fastmail.fm
+        disable_usage_reporting: 'True'
+        project: reference-database
+
+       Pick configuration to use:
+       [1] Re-initialize this configuration [immport] with new settings 
+       [2] Create a new configuration
+       [3] Switch to and re-initialize existing configuration: [default]
+       Please enter your numeric choice:  

@@ -50,4 +50,62 @@ You could refer to the [Google Doc](https://cloud.google.com/sdk/docs/quickstart
        [1] Re-initialize this configuration [immport] with new settings 
        [2] Create a new configuration
        [3] Switch to and re-initialize existing configuration: [default]
-       Please enter your numeric choice:  
+       Please enter your numeric choice:  1
+
+       Your current configuration has been set to: [immport]
+
+       Choose the account you would like to use to perform operations for 
+       this configuration:
+       [1] ticopittard@gmail.com
+       [2] wspem@fastmail.fm
+       [3] Log in with a new account
+       Please enter your numeric choice:  2
+
+       You are logged in as: [wspem@fastmail.fm].
+
+       Pick cloud project to use: 
+       [1] reference-database
+       [2] test-project-221120
+       [3] Create a new project
+       Please enter numeric choice or text value (must exactly match list): 1
+
+       Your current project has been set to: [reference-database].
+
+       Do you want to configure a default Compute Region and Zone? (Y/n)?  Y
+
+       Which Google Compute Engine zone would you like to use as project default?
+       If you do not specify a zone via a command line flag while working with Compute Engine resources, 
+       the default is assumed.
+
+       [1] us-east1-b
+       [2] us-east1-c
+       [3] us-east1-d
+       [4] us-east4-c
+       [5] us-east4-b
+       ..
+       ..
+       [47] europe-north1-a
+       [48] europe-north1-b
+       [49] europe-north1-c
+       [50] northamerica-northeast1-a
+       Enter "list" at prompt to print choices fully.
+       Please enter numeric choice or text value (must exactly match list item): 1
+
+       Your project default Compute Engine zone has been set to [us-east1-b].
+       You can change it by running [gcloud config set compute/zone NAME].
+
+       Your project default Compute Engine region has been set to [us-east1].
+       You can change it by running [gcloud config set compute/region NAME].
+
+       Your Google Cloud SDK is configured and ready to use!
+
+       * Commands that require authentication will use wspem@fastmail.fm by default
+       * Commands will reference project `reference-database` by default
+       * Compute Engine commands will use region `us-east1` by default
+       * Compute Engine commands will use zone `us-east1-b` by default
+
+       Run `gcloud help config` to learn how to change individual settings
+
+       This gcloud configuration is called [immport]. You can create additional configurations 
+       if you work with multiple accounts and/or projects.
+Run `gcloud topic configurations` to learn more.

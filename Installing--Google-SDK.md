@@ -28,3 +28,8 @@ After downloading the appropriate file do the following to unzip and de-tar the 
 
      Enter a path to an rc file to update, or leave blank to use 
      [/Users/esteban/.bash_profile]: 
+
+## Initializing the SDK
+
+You could refer to the [Google Doc](https://cloud.google.com/sdk/docs/quickstart-macos) to see how to initialize your environment though I'll show you how mine looks. You already have access to the cloud resources since your id is already associated with the project. However, if you are like me then you might have several Google ids or are managing different projects. The good news is that if this is the case then you can easily switch between projects or ids. If you have just one Google id then it's really simple. 
+

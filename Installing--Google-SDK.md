@@ -74,8 +74,8 @@ You could refer to the [Google Doc](https://cloud.google.com/sdk/docs/quickstart
        Do you want to configure a default Compute Region and Zone? (Y/n)?  Y
 
        Which Google Compute Engine zone would you like to use as project default?
-       If you do not specify a zone via a command line flag while working with Compute Engine resources, 
-       the default is assumed.
+       If you do not specify a zone via a command line flag while working with Compute 
+       Engine resources, the default is assumed.
 
        [1] us-east1-b
        [2] us-east1-c
@@ -106,6 +106,6 @@ You could refer to the [Google Doc](https://cloud.google.com/sdk/docs/quickstart
 
        Run `gcloud help config` to learn how to change individual settings
 
-       This gcloud configuration is called [immport]. You can create additional configurations 
-       if you work with multiple accounts and/or projects.
-Run `gcloud topic configurations` to learn more.
+       This gcloud configuration is called [immport]. You can create additional 
+       configurations if you work with multiple accounts and/or projects.
+       Run `gcloud topic configurations` to learn more.

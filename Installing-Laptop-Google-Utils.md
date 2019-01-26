@@ -7,3 +7,10 @@ Everyone seems to be using Apple laptops so these instructions will related to A
 
 After downloading this file do the following:
 
+     $ cd Downloads
+     $ gzip -dc google-cloud-sdk-231.0.0-darwin-x86_64.tar.gz | tar -xvf -
+     $ cd google-cloud-sdk
+     
+
+     # Next ssh into the Amazon server. As mentioned previously 
+     # this address might change over time

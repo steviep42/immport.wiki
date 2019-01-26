@@ -5,7 +5,7 @@ Everyone seems to be using Apple laptops so these instructions will related to A
 
 [[https://github.com/steviep42/immport/blob/master/images/mac_641.png]]
 
-After downloading this file do the following:
+After downloading the appropriate file do the following to unzip and de-tar the file so you can install the SDK locally. 
 
      $ cd Downloads
      $ gzip -dc google-cloud-sdk-231.0.0-darwin-x86_64.tar.gz | tar -xvf -

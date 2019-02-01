@@ -33,12 +33,12 @@ After this you should be able to use the package. Here is an example session usi
      > study <- CreateConnection("SDY80")
      > study$listDatasets()
        datasets
-	   fcs_analyzed_result
-	   cohort_membership
-	   demographics
-	   elispot
-	   neut_ab_titer
-	   gene_expression_files
+	  fcs_analyzed_result
+	  cohort_membership
+	  demographics
+	  elispot
+	  neut_ab_titer
+	  gene_expression_files
        Expression Matrices
 	   SDY80_Other_Cohort2_Geo
 	   SDY80_PBMC_Cohort2_Geo

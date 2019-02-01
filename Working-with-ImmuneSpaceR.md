@@ -1,5 +1,3 @@
-## ImmuneSpaceR
-
 ImmuneSpaceR is a thin wrapper around Rlabkey to access the [ImmuneSpace](https://www.immunespace.org/) database from R. ImmuneSpace provides a set of standardized modules to explore datasets, and perform specific analyses. We can use the ImmuneSpaceR package to get this information from with R itself. Some setup is require to do this. 
 
 ## Userid on ImmuneSpace

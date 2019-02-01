@@ -43,7 +43,7 @@ After this you should be able to use the package. Here is an example session usi
 	   SDY80_Other_Cohort2_Geo
 	   SDY80_PBMC_Cohort2_Geo
 
-Let's fetch the fcs_analyzed_result <- study$getDataset("fcs_analyzed_result") file that was used in the example on the Google storage for SDY80. 
+Let's fetch the **fcs_analyzed_result** file that was used in the example on the Google storage for SDY80. 
 
        > fcs_analyzed_result <- study$getDataset("fcs_analyzed_result")
        > head(fcs_analyzed_result)[1:4,1:10]
@@ -57,3 +57,4 @@ Let's fetch the fcs_analyzed_result <- study$getDataset("fcs_analyzed_result") f
          2:                   2.07       percentage         CD45+CD3+CD4+CD8-CD25+
          3:                   96.7       percentage         CD45+CD3+CD8+CD4-CD27+
          4:                   1.63       percentage         CD45+CD3+CD4+CD8-CD38+
+

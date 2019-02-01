@@ -58,5 +58,34 @@ Let's fetch the **fcs_analyzed_result** file that was used in the example on the
          3:                   96.7       percentage         CD45+CD3+CD8+CD4-CD27+
          4:                   1.63       percentage         CD45+CD3+CD4+CD8-CD38+
 
-We could then use this as input to the [converter program we wrote](https://github.com/steviep42/immport/blob/master/src/R/fcs_converter.Rmd) to generate the annotation and data matrix for the fcs data. 
+We could then use this as input to the [converter program we wrote](https://github.com/steviep42/immport/blob/master/src/R/fcs_converter.Rmd) to generate the annotation and data matrix for the fcs data. We could also process the **neut_ab_data** 
+
+
+       > neut_ab_titer <- study$getDataset("neut_ab_titer")
+       > neut_ab_titer
+         participant_id age_reported gender                      race  cohort study_time_collected
+         1:   SUB114493.80           34 Female                     White Cohort2                    0
+         2:   SUB114489.80           38   Male                     Asian Cohort2                    7
+         3:   SUB114464.80           25 Female                     Asian Cohort2                   -7
+         4:   SUB114465.80           23   Male                     White Cohort2                    7
+         5:   SUB114476.80           33   Male                     White Cohort2                    7
+         ---                                                                                          
+        956:   SUB114460.80           22 Female                     Asian Cohort2                    7
+        957:   SUB114511.80           22 Female                     White Cohort2                    7
+        958:   SUB114469.80           56 Female                     White Cohort2                    0
+        959:   SUB114491.80           21 Female Black or African American Cohort2                   28
+        960:   SUB114503.80           39 Female Black or African American Cohort2                   28
+             study_time_collected_unit              virus value_preferred unit_preferred
+        1:                      Days A_Uruguay_716_2007           20.00 Antibody titer
+        2:                      Days B_Brisbane_60_2001          320.00 Antibody titer
+        3:                      Days B_Brisbane_60_2001          320.00 Antibody titer
+        4:                      Days      A_Ca_07_swine           80.00 Antibody titer
+        5:                      Days      A_Ca_07_swine           19.99 Antibody titer
+ ---                                                                            
+956:                      Days A/Brisbane/59/2007         1280.00 Antibody titer
+957:                      Days B_Brisbane_60_2001          320.00 Antibody titer
+958:                      Days A/Brisbane/59/2007           19.99 Antibody titer
+959:                      Days A/Uruguay/716/2007         1280.00 Antibody titer
+960:                      Days B/Brisbane/60/2008          320.00 Antibody titer
+ 
 

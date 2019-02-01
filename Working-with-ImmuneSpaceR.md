@@ -26,3 +26,34 @@ The format of the **.netrc** file will look like the following though you will n
      machine www.immunespace.org
      login myUser@mySite.com
      password superSecretPassword
+
+After this you should be able to use the package. Here is an example session using one of the example studies from Immport.
+
+     > library(ImmuneSpaceR)
+     > study <- CreateConnection("SDY80")
+     > study$listDatasets()
+       datasets
+	   fcs_analyzed_result
+	   cohort_membership
+	   demographics
+	   elispot
+	   neut_ab_titer
+	   gene_expression_files
+       Expression Matrices
+	   SDY80_Other_Cohort2_Geo
+	   SDY80_PBMC_Cohort2_Geo
+
+Let's fetch the fcs_analyzed_result <- study$getDataset("fcs_analyzed_result") file that was used in the example on the Google storage for SDY80. 
+
+       > fcs_analyzed_result <- study$getDataset("fcs_analyzed_result")
+       > head(fcs_analyzed_result)[1:4,1:10]
+         participant_id age_reported gender  race  cohort study_time_collected study_time_collected_unit
+         1:   SUB114469.80           56 Female White Cohort2                   -7                      Days
+         2:   SUB114476.80           33   Male White Cohort2                    0                      Days
+         3:   SUB114477.80           21 Female White Cohort2                    0                      Days
+         4:   SUB114496.80           24 Female White Cohort2                    0                      Days
+         population_cell_number cell_number_unit population_definition_reported
+         1:                   56.8       percentage                      CD45+CD3+
+         2:                   2.07       percentage         CD45+CD3+CD4+CD8-CD25+
+         3:                   96.7       percentage         CD45+CD3+CD8+CD4-CD27+
+         4:                   1.63       percentage         CD45+CD3+CD4+CD8-CD38+

@@ -17,9 +17,14 @@ Install the package by following the instructions [given here](https://github.co
 
 ## Setup your .netrc file
 
-The database is accessed with your credentials. A .netrc file storing login and password information is required.
-In your home directory, create a file called **.netrc** Note that there is a leading period in front. On a Mac your home directory is simply your default folder when you log in. If you are in doubt then simply do:
+The database will be accessed using the userid / password pair your created to access the IummuneSpace site. 
+The R package will want to read a file from your home folder/directory called .netrc which contains your login and password information. So, in your home directory, create a file called **.netrc** Note that there is a leading period in front. On a Mac your home directory is simply your default folder when you log in. If you are in doubt then simply do:
 
     > Sys.getenv("HOME")
      [1] "/Users/esteban"
 
+The format of the **.netrc** file will look like the following though you will need to replace the login and password with your information.
+
+     machine www.immunespace.org
+     login myUser@mySite.com
+     password superSecretPassword

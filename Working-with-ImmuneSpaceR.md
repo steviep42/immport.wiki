@@ -58,3 +58,5 @@ Let's fetch the **fcs_analyzed_result** file that was used in the example on the
          3:                   96.7       percentage         CD45+CD3+CD8+CD4-CD27+
          4:                   1.63       percentage         CD45+CD3+CD4+CD8-CD38+
 
+We could then use this as input to the [converter program we wrote](https://github.com/steviep42/immport/blob/master/src/R/fcs_converter.Rmd)to generate the annotation and data matrix for the fcs data. 
+

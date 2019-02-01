@@ -81,11 +81,10 @@ We could then use this as input to the [converter program we wrote](https://gith
         3:                      Days B_Brisbane_60_2001          320.00 Antibody titer
         4:                      Days      A_Ca_07_swine           80.00 Antibody titer
         5:                      Days      A_Ca_07_swine           19.99 Antibody titer
- ---                                                                            
-956:                      Days A/Brisbane/59/2007         1280.00 Antibody titer
-957:                      Days B_Brisbane_60_2001          320.00 Antibody titer
-958:                      Days A/Brisbane/59/2007           19.99 Antibody titer
-959:                      Days A/Uruguay/716/2007         1280.00 Antibody titer
-960:                      Days B/Brisbane/60/2008          320.00 Antibody titer
+        ---                                                                            
+        956:                      Days A/Brisbane/59/2007         1280.00 Antibody titer
+        957:                      Days B_Brisbane_60_2001          320.00 Antibody titer
+        958:                      Days A/Brisbane/59/2007           19.99 Antibody titer
+        959:                      Days A/Uruguay/716/2007         1280.00 Antibody titer
+        960:                      Days B/Brisbane/60/2008          320.00 Antibody titer
  
-

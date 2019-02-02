@@ -11,6 +11,7 @@ Install the package by following the instructions [given here](https://github.co
 ## Start an R Session
 
      > source("https://bioconductor.org/biocLite.R")
+     # Do the following to install the package. You only need to do this once
      > biocLite("ImmuneSpaceR")
 
 ## Setup your .netrc file

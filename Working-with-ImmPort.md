@@ -5,10 +5,13 @@ The instructions for installing the Aspera Client are available [here](https://w
 [[https://github.com/steviep42/immport/blob/master/images/immportsdy180.png]]
 
 
-Let's say that you want to download the entire folder or just some of the files. Click the icon for downloading next to "SDY180" in the "Study" column. This will take you to a window that looks like the following from which you can browse and then select specific files for downloading. The 
+Let's say that you want to download the entire folder or just some of the files. Click the icon for downloading next to "SDY180" in the "Study" column. This will take you to a window that looks like the following from which you can browse and then select specific files for downloading. 
 
 
 [[https://github.com/steviep42/immport/blob/master/images/sdy180.png]]
 
 
+From here you could select some files such as in the example below. You could then click the second column icon to initiate a download. 
+
+[[https://github.com/steviep42/immport/blob/master/images/sdy180_down.png]]
 

@@ -11,7 +11,11 @@ Let's say that you want to download the entire folder or just some of the files.
 [[https://github.com/steviep42/immport/blob/master/images/sdy180.png]]
 
 
-From here you could select some files such as in the example below. You could then click the second column icon to initiate a download. 
+From here you could select some files such as in the example below. You could then click the blue "Download" button to initiate the transfer/download.
 
 [[https://github.com/steviep42/immport/blob/master/images/sdy180_down.png]]
+
+
+From here you will get a pop up from the IBM Aspera client that manages the download. 
+
 

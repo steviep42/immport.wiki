@@ -16,6 +16,9 @@ From here you could select some files such as in the example below. You could th
 [[https://github.com/steviep42/immport/blob/master/images/sdy180_down.png]]
 
 
-From here you will get a pop up from the IBM Aspera client that manages the download. 
+From here you will get a pop up from the IBM Aspera client that manages the download. It will look something like the following:
+
+[[https://github.com/steviep42/immport/blob/master/images/asp.png]]
+
 
 

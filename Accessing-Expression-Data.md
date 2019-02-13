@@ -102,16 +102,3 @@ Load the libraries
         [7] "BS630797" "BS630860" "BS630798" "BS630861" "BS630799" "BS630862"
         [13] "BS630800" "BS630863" "BS630801" "BS630864" "BS630802" "BS630865"
   
-varLabels(sample.phenoData)
-
-# Get the biosample_accession name
-sample.phenoData$biosample_accession
-
-# Get the sample names
-sampleNames(sample.phenoData)
-
-
-# Get feature Names
-featureNames(sample.phenoData)
-
-

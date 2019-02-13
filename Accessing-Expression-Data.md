@@ -15,14 +15,14 @@ Load the libraries
      # See what datasets are available
 
      > tmp$listDatasets()
-     datasets
+      datasets
 	fcs_analyzed_result
 	cohort_membership
 	demographics
 	elispot
 	neut_ab_titer
 	gene_expression_files
-      Expression Matrices
+       Expression Matrices
 	SDY80_Other_Cohort2_Geo
 	SDY80_PBMC_Cohort2_Geo
 
@@ -35,7 +35,7 @@ Load the libraries
 
      # There are two matrices you can get
 
-     > sdy80_other_cohort2 <- tmp$getGEMatrix("SDY80_Other_Cohort2_Geo")
+       > sdy80_other_cohort2 <- tmp$getGEMatrix("SDY80_Other_Cohort2_Geo")
 
        Downloading matrix..
        Constructing ExpressionSet
@@ -43,7 +43,7 @@ Load the libraries
        # What you get back is an expression set that can be inspected using methods 
        # from Biobase which is part of the BioConductor library
 
-     > sdy80_other_cohort2
+       > sdy80_other_cohort2
        ExpressionSet (storageMode: lockedEnvironment)
        assayData: 22451 features, 117 samples 
          element names: exprs 
@@ -63,7 +63,7 @@ Load the libraries
      # Pull out the actual matrix
      # This might be all we need for the ImmPort project
 
-      exprs(sdy80_other_cohort2)[1:5,1:5]
+     > exprs(sdy80_other_cohort2)[1:5,1:5]
                    BS630794 BS630857 BS630795 BS630858 BS630796
          FAM87B    5.764936 5.635085 5.415709 5.540884 5.247798
          LINC01128 6.374157 6.263569 6.363796 6.634145 6.445614

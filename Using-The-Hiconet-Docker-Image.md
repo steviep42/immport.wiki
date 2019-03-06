@@ -10,3 +10,12 @@ While you do NOT have to create a Docker Hub account it is helpful to do so if y
 
 [[https://github.com/steviep42/immport/blob/master/images/docker_log.png]]
 
+### After The Install
+
+The Docker daemon will be started as part of the installation which means you can start using it immediately. To try it out, start a Terminal and type the following. Notice that there are no active containers that are running images. 
+
+      $ docker ps
+        CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              
+        PORTS               NAMES
+      $ 
+

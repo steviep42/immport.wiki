@@ -108,7 +108,8 @@ But the image is still there in case we need it in the future. We could delete i
 
 Note that I can always **pull** the latest version of an image if what I have is old or stale. This is similar to what one might do on Github wherein you pull in the latest version of code. 
 
-       Using default tag: latest
-       latest: Pulling from steviep42/hico
-       Digest: sha256:bfdf2fff41f9076a8ed20278f0271e1325e3cfa8ba9b76c06f66ca3d6c2f3124
-       Status: Image is up to date for steviep42/hico:latest
+      $ docker pull steviep42/hico
+        Using default tag: latest
+        latest: Pulling from steviep42/hico
+        Digest: sha256:bfdf2fff41f9076a8ed20278f0271e1325e3cfa8ba9b76c06f66ca3d6c2f3124
+        Status: Image is up to date for steviep42/hico:latest

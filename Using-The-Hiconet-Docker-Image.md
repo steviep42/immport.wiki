@@ -28,5 +28,25 @@ The Docker daemon will be started as part of the installation which means you ca
         PORTS               NAMES
       $ 
 
-Before we run the Hiconet docker, consider that we will need to provide a shared file space that both the container can see along with operating system. On the Mac, this is easy since by default the Docker service makes available the **/Users** folder. But you need to tell Docker that you want to use it when you are running a container. So here is an example of running the hiconet image in a container. Remember, you want to have two Terminal windows available - one to start and interact with the hiconet Container and another to manage the container using Docker commands. 
+Before we run the Hiconet docker, consider that we will need to provide a shared file space that both the container can see along with operating system. On the Mac, this is easy since by default the Docker service makes available the **/Users** folder. But you need to tell Docker that you want to use it when you are running a container. 
+
+So here is an example of running the hiconet image in a container. Remember, you want to have two Terminal windows available - one to start and interact with the hiconet Container and another to manage the container using Docker commands. 
+
+      $ docker run -it -v /Users:/Users steviep42/hico
+      root@f9f59ee24998:/# ls
+      Users  bin  boot  dev  etc  home  lib  lib64  media  mnt  opt  proc  root  run  sbin  srv  sys  tmp  usr  
+
+      # Our home directory is visible to the container      
+      root@f9f59ee24998:/# cd Users
+
+      # We can list files
+      root@f9f59ee24998:/Users# ls
+      Guest  Shared  esteban
+
+      root@f9f59ee24998:/Users# ls esteban
+      2017-08-31-nsf-icorps-intro.html                                                 genotype.csv
+      2017-08-31-nsf-icorps-intro.md                                                   get_sqrt.R
+      2017-08-31-nsf-icorps-intro.rmd                                                  ggplotstuff
+      AMAZON.DIR                      
+            
 

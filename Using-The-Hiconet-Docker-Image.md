@@ -2,6 +2,13 @@
 
 I put together a basic docker image of the hiconet module that can be run in a container. Note that the image does not contain the hiconet stuff although it could. It's just that hiconet is currently under development and in a private repo at https://github.com/shuzhao-li/hiconet so I'll assume that you can download the module and use it with the Docker. 
 
+### The Least You Need to Know
+
+Docker **images** can be thought of as highly portable, lightweight services that do very specific things. In reality they could be full on operating systems with lots of capabilities but the trend, or so called "best practice", is to create a "lean" image that contains the minimum for what you want to accomplish with your code.
+In this case, the hiconet image has the python3 necessary to run the hiconet package. We could winnow this down to a smaller size but that is for later. Once the image is created, you can run the image anywhere (your laptop, a desktop, an Amazon or Google instance) there is an installation of the Docker software appropriate for your system. We already took care of that in the previous step. 
+
+Docker **containers** take **images** and present them to users. They provide a "house" for the running image. There are a number of **docker** commands that allow you to start, stop, change, edit, and remove images. You will need two terminal windows - one to start the image and another to manage it. 
+
 ### Running the Image In a Container
 
 Install the Docker software for your operating system. Most of us use Macs so this means going  to https://docs.docker.com/docker-for-mac/install/ and following the directions. This is straightforward. As part of the install you will be asked to supply your password. Upon successful completion you will see a panel like the following. 
@@ -18,4 +25,6 @@ The Docker daemon will be started as part of the installation which means you ca
         CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              
         PORTS               NAMES
       $ 
+
+Before we run the Hiconet docker, 
 

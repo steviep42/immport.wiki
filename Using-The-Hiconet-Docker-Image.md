@@ -79,6 +79,8 @@ According to the instructions on the [repo](https://github.com/shuzhao-li/hicone
       'neut_ab_titer__data_matrix.txt', 'file_feature_annotati
 
 
+### Stopping The Container
+
 So if you have more study folders in your home folder you could process them similarly. At this point you could choose to exit the container simply by typing **exit** or hitting **CTRL-d**. You could also stop the docker by using a docker management command in another terminal window. Let's see what Docker thinks is currently happening:
 
       $ docker ps
@@ -102,7 +104,9 @@ But the image is still there in case we need it in the future. We could delete i
        r-base              latest              880eb7da671b        40 hours ago        655MB
        hello-world         latest              fce289e99eb9        2 months ago        1.84kB
 
-Note that I can always **pull** the latest version of an image if what I have is old or stale:
+### Getting The Latest Image Version
+
+Note that I can always **pull** the latest version of an image if what I have is old or stale. This is similar to what one might do on Github wherein you pull in the latest version of code. 
 
        Using default tag: latest
        latest: Pulling from steviep42/hico

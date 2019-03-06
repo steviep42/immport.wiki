@@ -79,5 +79,32 @@ According to the instructions on the [repo](https://github.com/shuzhao-li/hicone
       'neut_ab_titer__data_matrix.txt', 'file_feature_annotati
 
 
+So if you have more study folders in your home folder you could process them similarly. At this point you could choose to exit the container simply by typing **exit** or hitting **CTRL-d**. You could also stop the docker by using a docker management command in another terminal window. Let's see what Docker thinks is currently happening:
+
+      $ docker ps
+       CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                         
+       77e116fc5494        steviep42/hico      "/bin/bash"         5 minutes ago       Up 5 minutes                            
+
+      $ docker stop 77e116fc5494
+
+So we have stopped the container, thus the results of the **ps** command are empty
+
+      $ docker ps
+        CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS       
 
  
+But the image is still there in case we need it in the future. We could delete it but there really is no reason to. The following command shows all the images I have recently accessed. If an image doesn't exist locally then it will be pulled in (assuming that it is on Docker hub). 
+
+       $ docker images 
+       REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+       steviep42/hico      latest              e0adf4cfd32a        18 hours ago        1.02GB
+       steviep42/hico      <none>              df41c5def4e9        20 hours ago        213MB
+       r-base              latest              880eb7da671b        40 hours ago        655MB
+       hello-world         latest              fce289e99eb9        2 months ago        1.84kB
+
+Note that I can always **pull** the latest version of an image if what I have is old or stale:
+
+       Using default tag: latest
+       latest: Pulling from steviep42/hico
+       Digest: sha256:bfdf2fff41f9076a8ed20278f0271e1325e3cfa8ba9b76c06f66ca3d6c2f3124
+       Status: Image is up to date for steviep42/hico:latest

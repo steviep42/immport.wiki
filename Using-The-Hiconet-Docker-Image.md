@@ -30,23 +30,54 @@ The Docker daemon will be started as part of the installation which means you ca
 
 Before we run the Hiconet docker, consider that we will need to provide a shared file space that both the container can see along with operating system. On the Mac, this is easy since by default the Docker service makes available the **/Users** folder. But you need to tell Docker that you want to use it when you are running a container. 
 
+### Interacting With The Local Filesystem
+
 So here is an example of running the hiconet image in a container. Remember, you want to have two Terminal windows available - one to start and interact with the hiconet Container and another to manage the container using Docker commands. 
 
       $ docker run -it -v /Users:/Users steviep42/hico
-      root@f9f59ee24998:/# ls
+      root@77e116fc5494:/# ls
       Users  bin  boot  dev  etc  home  lib  lib64  media  mnt  opt  proc  root  run  sbin  srv  sys  tmp  usr  
 
       # Our home directory is visible to the container      
-      root@f9f59ee24998:/# cd Users
+      root@77e116fc5494:/# cd Users
 
       # We can list files
-      root@f9f59ee24998:/Users# ls
+      root@77e116fc5494:/Users# ls
       Guest  Shared  esteban
 
-      root@f9f59ee24998:/Users# ls esteban
+      root@77e116fc5494:/Users# ls esteban
       2017-08-31-nsf-icorps-intro.html                                                 genotype.csv
       2017-08-31-nsf-icorps-intro.md                                                   get_sqrt.R
       2017-08-31-nsf-icorps-intro.rmd                                                  ggplotstuff
       AMAZON.DIR                      
             
+### Running Hiconet
 
+If you haven't already then download the [hiconet repo](https://github.com/shuzhao-li/hiconet). I have it in a local folder called **/Users/esteban/HICO**
+
+      root@77e116fc5494:/Users# ls /Users/esteban/HICO
+      hiconet-master  hiconet-master.zip
+
+According to the instructions on the [repo](https://github.com/shuzhao-li/hiconet) we can run the test case using SDY80 which is supplied as part of the repo code.
+
+      root@77e116fc5494:/# cd /Users/esteban/HICO/hiconet-master
+
+      root@77e116fc5494:/Users/esteban/HICO/hiconet-master# ls
+      LICENSE  README.md  build  dist  hiconet  hiconet.egg-info  setup.py
+
+      root@77e116fc5494:/Users/esteban/HICO/hiconet-master# 
+
+      # Let's run hiconet
+
+      root@77e116fc5494:/Users/esteban/HICO/hiconet-master# python3 hiconet/HiCoNet.py hiconet/datasets/SDY80
+      Working on {'name': 'genes', 'datatype': 'transcriptomics', 'file_data_matrix': 'BTMactivity_SDY80.txt',
+      'file_feature_annotation': '', 'file_observation_annotation': 'biosample.txt', 'file_unstructured': ''}
+      [0, 9, 5, None] self.timepoints {0, 1, 70, 7, -7, 28}
+      number of features:  346
+      number of communities:  11
+      Working on {'name': 'antibody', 'datatype': 'antibody', 'file_data_matrix':
+      'neut_ab_titer__data_matrix.txt', 'file_feature_annotati
+
+
+
+ 

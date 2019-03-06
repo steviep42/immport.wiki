@@ -4,7 +4,7 @@ I put together a basic docker image of the hiconet module that can be run in a c
 
 ### Running the Image In a Container
 
-Install the Docker software for your operating system. Most of us use Macs so this means going  to https://docs.docker.com/docker-for-mac/install/ and following the directions. This is straightforward. As part of the install you will be asked to supply your password. Upon successful completion you will see a panel like this: 
+Install the Docker software for your operating system. Most of us use Macs so this means going  to https://docs.docker.com/docker-for-mac/install/ and following the directions. This is straightforward. As part of the install you will be asked to supply your password. Upon successful completion you will see a panel like the following. While you do NOT have to create a Docker Hub account it is helpful to do so if you anticipate working at all with Docker images. It's a free service and your Docker images can be found by others which simplifies distribution. Think of Docker Hub as being analgous to Git Hub except for Docker images instead of software code. 
 
 [[https://github.com/steviep42/immport/blob/master/images/docker_log.png]]
 

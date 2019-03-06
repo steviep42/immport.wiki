@@ -5,7 +5,7 @@ I put together a basic docker image of the hiconet module that can be run in a c
 ### The Least You Need to Know
 
 Docker **images** can be thought of as highly portable, lightweight services that do very specific things. In reality they could be full on operating systems with lots of capabilities but the trend, or so called "best practice", is to create a "lean" image that contains the minimum for what you want to accomplish with your code.
-In this case, the hiconet image has the python3 necessary to run the hiconet package. 
+In this case, the hiconet image has the python modules necessary to run the hiconet package. 
 
 We could winnow this down to a smaller size but that is for later. Once the image is created, you can run the image anywhere (your laptop, a desktop, an Amazon or Google instance) there is an installation of the Docker software appropriate for your system. We will take care of that in the next step. 
 
@@ -28,5 +28,5 @@ The Docker daemon will be started as part of the installation which means you ca
         PORTS               NAMES
       $ 
 
-Before we run the Hiconet docker, 
+Before we run the Hiconet docker, consider that we will need to provide a shared file space that both the container can see along with operating system. On the Mac, this is easy since by default the Docker service makes available the **/Users** folder. But you need to tell Docker that you want to use it when you are running a container. So here is an example of running the hiconet image in a container. Remember, you want to have two Terminal windows available - one to start and interact with the hiconet Container and another to manage the container using Docker commands. 
 

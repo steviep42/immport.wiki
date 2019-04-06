@@ -35,6 +35,7 @@ Before we run the Hiconet docker, consider that we will need to provide a shared
 So here is an example of running the hiconet image in a container. Remember, you want to have two Terminal windows available - one to start and interact with the hiconet Container and another to manage the container using Docker commands. 
 
       $ docker run -it -v /Users/esteban/Downloads:/home/Downloads steviep42/hico
+
         Unable to find image 'steviep42/hico:latest' locally
         latest: Pulling from steviep42/hico
         6cf436f81810: Pull complete 
@@ -64,37 +65,61 @@ So here is an example of running the hiconet image in a container. Remember, you
         
 ## Running Hiconet
 
-So there are two ways to run hiconet with the docker. The easiest way is to run the docker and use its internal copy of the hiconet modules. 
+So there are two ways to run hiconet with the docker: 1) Using the internal copy of hiconet within the Docker or 2) by using the docker in conjunction with a downloaded or cloned copy of the hiconet repository. The second approach is useful if you want the absolute most up to date version of hiconet and cannot wait till the docker image is updated. 
+
+### Using the internal copy of hiconet with the Docker image
+
+The easiest way is to run the docker and use its internal copy of the hiconet modules. Let's assume that I have a copy of the SDY80 study folder on my local hard drive at /Users/esteban/SDY80
     
-        docker run -it -v /Users/esteban/Downloads:/home/Downloads steviep42/hico
-        root@44300cfe4fff:/# 
+        $ docker run -it -v /Users/esteban/Downloads:/home/Downloads steviep42/hico
+        root@44300cfe4fff:/# hico /home/Downloads/SDY80
+   
+        /usr/local/src/hiconet/input_functions.py:151: YAMLLoadWarning: calling yaml.load() without Loader=... is 
+        deprecated, as the default Loader is unsafe. Please read https://msg.pyyaml.org/load for full details.
+        eturn yaml.load(open(yaml_file).read())
+        Working on {'name': 'genes', 'datatype': 'transcriptomics', 'file_data_matrix': 'BTMactivity_SDY80.txt', 
+       'file_feature_annotation': '', 'file_observation_annotation': 'biosample.txt', 'file_unstructured': ''}
+       [0, 9, 5, None]
+        self.timepoints {0, 1, 70, 7, -7, 28}
+        number of features:  346
+        number of communities:  11
 
-The first is to download a copy of most recent github
-version of hiconet. So go download the [hiconet repo](https://github.com/shuzhao-li/hiconet). I have it in a local folder called **/Users/esteban/Downloads/**
+### Use the internal hico command within the Docker
 
+The second approach is to download a copy of most recent github version of hiconet. So go clone the [hiconet repo](https://github.com/shuzhao-li/hiconet). Here I will use **/Users/esteban/Downloads/** to contain the repo.
+ 
+      # I'm using an Apple 
+      $ cd /Users/esteban/Downloads
+      $ git clone https://github.com/shuzhao-li/hiconet.git
+
+      Cloning into 'hiconet'...
+      remote: Enumerating objects: 156, done.
+      remote: Counting objects: 100% (156/156), done.
+      remote: Compressing objects: 100% (120/120), done.
+      remote: Total 156 (delta 63), reused 123 (delta 32), pack-reused 0
+      Receiving objects: 100% (156/156), 2.15 MiB | 6.17 MiB/s, done.
+      Resolving deltas: 100% (63/63), done.
+
+      $ cd hiconet
+      $ ls
+      LICENSE		README.md	hiconet		setup.py
+
+      # Run the Docker
+      $ docker run -it -v ~/Downloads:/home/Downloads steviep42/hico
+      root@cd25e1acffee:/# cd /home/Downloads/hiconet
+
+      root@cd25e1acffee:/home/Downloads/hiconet# python3 -m hiconet.HiCoNet /home/Downloads/SDY80
+
+      /home/Downloads/hiconet/hiconet/input_functions.py:151: YAMLLoadWarning: calling yaml.load() without 
+      Loader=... is deprecated, as the default Loader is unsafe. Please read https://msg.pyyaml.org/load for full 
+      details return yaml.load(open(yaml_file).read())
+      Working on {'name': 'genes', 'datatype': 'transcriptomics', 'file_data_matrix': 'BTMactivity_SDY80.txt', 
+      'file_feature_annotation': '', 'file_observation_annotation': 'biosample.txt', 'file_unstructured': ''}
+      [0, 9, 5, None]
+
+      $ python3 -m hiconet.HiCoNet /home/Downloads/SDY80
       root@77e116fc5494:/Users# ls /Users/esteban/HICO
       hiconet-master  hiconet-master.zip
-
-According to the instructions on the [repo](https://github.com/shuzhao-li/hiconet) we can run the test case using SDY80 which is supplied as part of the repo code.
-
-      root@77e116fc5494:/# cd /Users/esteban/HICO/hiconet-master
-
-      root@77e116fc5494:/Users/esteban/HICO/hiconet-master# ls
-      LICENSE  README.md  build  dist  hiconet  hiconet.egg-info  setup.py
-
-      root@77e116fc5494:/Users/esteban/HICO/hiconet-master# 
-
-      # Let's run hiconet
-
-      root@77e116fc5494:/Users/esteban/HICO/hiconet-master# python3 hiconet/HiCoNet.py hiconet/datasets/SDY80
-      Working on {'name': 'genes', 'datatype': 'transcriptomics', 'file_data_matrix': 'BTMactivity_SDY80.txt',
-      'file_feature_annotation': '', 'file_observation_annotation': 'biosample.txt', 'file_unstructured': ''}
-      [0, 9, 5, None] self.timepoints {0, 1, 70, 7, -7, 28}
-      number of features:  346
-      number of communities:  11
-      Working on {'name': 'antibody', 'datatype': 'antibody', 'file_data_matrix':
-      'neut_ab_titer__data_matrix.txt', 'file_feature_annotati
-
 
 ### Stopping The Container
 

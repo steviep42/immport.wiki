@@ -84,7 +84,7 @@ The easiest way is to run the docker and use its internal copy of the hiconet mo
         number of features:  346
         number of communities:  11
 
-### Use the internal hico command within the Docker
+### Use The docker with a cloned version of the repository
 
 The second approach is to download a copy of most recent github version of hiconet. So go clone the [hiconet repo](https://github.com/shuzhao-li/hiconet). Here I will use **/Users/esteban/Downloads/** to contain the repo.
  

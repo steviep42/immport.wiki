@@ -1,6 +1,6 @@
 ### Hiconet Docker Image
 
-I put together a basic docker image of the hiconet module that can be run in a container. Note that the image does not contain the hiconet stuff although it could. It's just that hiconet is currently under development and in a private repo at https://github.com/shuzhao-li/hiconet so I'll assume that for now you can download the module from the repo. This page shows you how to use the repo with the container - specifically how to test out hiconet on the SDY80 which is part of the repo. However, you can eaily generalize the following instructions to process other study folders. 
+I put together a basic docker image of the hiconet module that can be run in a container. This image contains the hiconet module in /usr/local/src for convenience. I've also added a BASH shell script to simply the execution of hiconet but you could also run it against a downloaded version of the repo at https://github.com/shuzhao-li/hiconet This page shows you how to use the repo with the container - specifically how to test out hiconet on the SDY80 which is part of the repo. However, you can easily generalize the following instructions to process other study folders. 
 
 ### The Least You Need to Know
 
@@ -34,26 +34,43 @@ Before we run the Hiconet docker, consider that we will need to provide a shared
 
 So here is an example of running the hiconet image in a container. Remember, you want to have two Terminal windows available - one to start and interact with the hiconet Container and another to manage the container using Docker commands. 
 
-      $ docker run -it -v /Users:/Users steviep42/hico
-      root@77e116fc5494:/# ls
-      Users  bin  boot  dev  etc  home  lib  lib64  media  mnt  opt  proc  root  run  sbin  srv  sys  tmp  usr  
+      $ docker run -it -v /Users/esteban/Downloads:/home/Downloads steviep42/hico
+        Unable to find image 'steviep42/hico:latest' locally
+        latest: Pulling from steviep42/hico
+        6cf436f81810: Pull complete 
+        987088a85b96: Pull complete 
+        b4624b3efe06: Pull complete 
+        d42beb8ded59: Pull complete 
+        316842f3f373: Pull complete 
+        d067d0cd9093: Pull complete 
+        82beaa833038: Pull complete 
+        Digest: sha256:bfdf2fff41f9076a8ed20278f0271e1325e3cfa8ba9b76c06f66ca3d6c2f3124
+        Status: Downloaded newer image for steviep42/hico:latest
 
-      # Our home directory is visible to the container      
-      root@77e116fc5494:/# cd Users
+        # The folder on my local hard drive /Users/esteban/Downloads is mapped onto the
+        # /home/Downloads folder on the Docker image
 
-      # We can list files
-      root@77e116fc5494:/Users# ls
-      Guest  Shared  esteban
+        root@4f5f8b673bf7:/# cd /home
+        root@4f5f8b673bf7:/home# ls
+        Downloads
 
-      root@77e116fc5494:/Users# ls esteban
-      2017-08-31-nsf-icorps-intro.html                                                 genotype.csv
-      2017-08-31-nsf-icorps-intro.md                                                   get_sqrt.R
-      2017-08-31-nsf-icorps-intro.rmd                                                  ggplotstuff
-      AMAZON.DIR                      
-            
-### Running Hiconet
+        # I have a copy of the SDY80 study folder in my Downloads folder
 
-If you haven't already then download the [hiconet repo](https://github.com/shuzhao-li/hiconet). I have it in a local folder called **/Users/esteban/HICO**
+        root@4f5f8b673bf7:/home# ls Downloads/SDY80
+        BTMactivity_SDY80.txt       SDY80_fcs__observation_annotation.txt  
+        neut_ab_titer__observation_annotation.txt  project.yaml
+        README.txt                  biosample.txt                          
+        SDY80_fcs__data_matrix.txt  neut_ab_titer__data_matrix.txt        
+        
+## Running Hiconet
+
+So there are two ways to run hiconet with the docker. The easiest way is to run the docker and use its internal copy of the hiconet modules. 
+    
+        docker run -it -v /Users/esteban/Downloads:/home/Downloads steviep42/hico
+        root@44300cfe4fff:/# 
+
+The first is to download a copy of most recent github
+version of hiconet. So go download the [hiconet repo](https://github.com/shuzhao-li/hiconet). I have it in a local folder called **/Users/esteban/Downloads/**
 
       root@77e116fc5494:/Users# ls /Users/esteban/HICO
       hiconet-master  hiconet-master.zip

@@ -108,7 +108,7 @@ So now you should be able to now see the interface for the application by aiming
 
 ### Testing it Out
 
-So clone or download the **hiconet** module at https://github.com/shuzhao-li/hiconet.git Once you have that folder you can go to the **Columbia** folder contained in the **datasets** folder. You can use files in this folder to check things out. 
+So clone or download the **hiconet** module at https://github.com/shuzhao-li/hiconet.git Once you have that folder you can go to the **Columbia** folder contained in the **datasets** folder. You can use files in this folder to check things out. Provide the inputs as indicated in the following image and the hit the same **Submit** button. 
 
 [[https://github.com/steviep42/immport/blob/master/images/cruncher_ui.png]]
 

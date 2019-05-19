@@ -112,3 +112,4 @@ So clone or download the **hiconet** module at https://github.com/shuzhao-li/hic
 
 [[https://github.com/steviep42/immport/blob/master/images/cruncher_ui.png]]
 
+[[https://github.com/steviep42/immport/blob/master/images/view_status.png]]

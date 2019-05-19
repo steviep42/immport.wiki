@@ -110,5 +110,5 @@ So now you should be able to now see the interface for the application by aiming
 
 So clone or download the **hiconet** module at https://github.com/shuzhao-li/hiconet.git Once you have that folder you can go to the **Columbia** folder contained in the **datasets** folder. You can use files in this folder to check things out. 
 
-
+[[https://github.com/steviep42/immport/blob/master/images/cruncher_ui.png]]
 

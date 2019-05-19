@@ -112,4 +112,6 @@ So clone or download the **hiconet** module at https://github.com/shuzhao-li/hic
 
 [[https://github.com/steviep42/immport/blob/master/images/cruncher_ui.png]]
 
+So after submission, you will see the following screen. At this point you can reload the page until you get a result after which you can view the results.
+
 [[https://github.com/steviep42/immport/blob/master/images/view_status.png]]

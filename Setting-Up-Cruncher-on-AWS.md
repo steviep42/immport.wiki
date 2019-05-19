@@ -24,20 +24,6 @@ the following:
 
     $ source ~/.bashrc
 
-### Get cruncher
-
-This is currently maintained in a private repo but I'll push it up over to my github soon. Anyway get a copy of the .zip file and push it up or clone it, whatever. Here is what it looks like on my instance. The Pipfile has all the dependencies specified including a reference to the **hiconet** module which underlies the application.
-
-    ubuntu@ip-172-30-1-157:~/cruncher-master$ ls
-    Pipfile  Pipfile.lock  Procfile  cruncher  manage.py
-
-### Run pipenv
-
-Next, let's actually use **pipenv** to install the **hiconet** package and all the prerequisites. This could take a few minutes.
-
-    $ cd ~/cruncher-master
-    $ pipenv install
-
 ### Setting Up Postgres
 
 So we'll use **postgres** instead of the built-in **sqlite3** since it performs better. Do the following:
@@ -57,6 +43,21 @@ So we'll use **postgres** instead of the built-in **sqlite3** since it performs 
     postgres@ip-172-30-1-157:~$ exit
     $
     
+### Get cruncher
+
+This is currently maintained in a private repo but I'll push it up over to my github soon. Anyway get a copy of the .zip file and push it up or clone it, whatever. Here is what it looks like on my instance. The Pipfile has all the dependencies specified including a reference to the **hiconet** module which underlies the application.
+
+    ubuntu@ip-172-30-1-157:~/cruncher-master$ ls
+    Pipfile  Pipfile.lock  Procfile  cruncher  manage.py
+
+### Run pipenv
+
+Next, let's actually use **pipenv** to install the **hiconet** package and all the prerequisites. This could take a few minutes.
+
+    $ cd ~/cruncher-master
+    $ pipenv install
+
+
 ### Change Django settings.py
 
 You'll need to make some changes to get Django to work correctly with the Postgrea database you just created. Edit the **settings.py** file in the **cruncher-master/cruncher** folder

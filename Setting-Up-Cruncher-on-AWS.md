@@ -57,8 +57,28 @@ So we'll use **postgres** instead of the built-in **sqlite3** since it performs 
     postgres@ip-172-30-1-157:~$ exit
     $
     
+### Change Django settings.py
 
+You'll need to make some changes to get Django to work correctly with the Postgrea database you just created. Edit the **settings.py** file in the **cruncher-master/cruncher** folder
 
+    DATABASES = {
+    'default': {
+     #        'ENGINE': 'django.db.backends.sqlite3',
+     #        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+     #    }
+         'ENGINE': 'django.db.backends.postgresql_psycopg2',
+         'NAME': 'django_db',
+         'USER': 'djdb',
+         'PASSWORD': 'djpassword',
+         'HOST': 'localhost',
+         'PORT': '',
+       }
+     }
 
+You might also go ahead and add the IPv4 number associated with your AWS instance into the ALLOWED_HOSTS stanza in the **settings.py** file:
 
-
+    ALLOWED_HOSTS = [
+        'localhost',
+        '.herokuapp.com',
+        '54.227.124.50',
+     ]

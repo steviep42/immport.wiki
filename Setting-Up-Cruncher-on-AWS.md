@@ -90,14 +90,25 @@ In the **cruncher-master** folder create a file in **cruncher-master** called **
       ubuntu@ip-172-30-1-157:~/cruncher-master $ more .env
       DJANGO_SECRET_KEY="blahblah"
 
+### Provoke DJANGO Migrations
+
+DJANGO needs to create its database against the Postgres server. 
+
+     $ pipenv shell
+     (cruncher-master) ubuntu@ip-172-30-1-157:~/cruncher-master$ python manage.py migrate
+
 ### Start Up Some Helpers
 
 This next step allows you to fire up **gunicorn** and **celery** which will handle work in a scalable fashion. Ideally you should put the following into a shell script and use **nohup** to run it or create a service script for management using the **service** tools in Ubuntu. But for now, do the following:
 
-
     $ gunicorn cruncher.wsgi:application --preload -b 0.0.0.0:8000 &
     $ celery --without-gossip --without-mingle --without-heartbeat -A cruncher worker -l info &
 
-So now you should be able to now see the interface for the application by aiming a browser at the IPv4 number of your Amazon instance. If this is registered in DNS then you can use the registered host name.
+So now you should be able to now see the interface for the application by aiming a browser at the IPv4 number of your Amazon instance. If this is registered in DNS then you can use the registered host name. For example http://54.227.124.50:8000
+
+### Testing it Out
+
+So clone or download the **hiconet** module at https://github.com/shuzhao-li/hiconet.git Once you have that folder you can go to the **Columbia** folder contained in the **datasets** folder. You can use files in this folder to check things out. 
+
 
 

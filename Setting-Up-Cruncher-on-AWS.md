@@ -4,11 +4,25 @@ These directions show how to run the **cruncher** application on an Ubuntu 18 in
 
 ### Instances and Package Installs
 
-Let's setup a new one, a t2.medium,  Ubuntu 18.04, 20GB, open ports on 80,22,8000,8080 although you can remap Django / gunicorn ports to whatever you want. Then login and do the following. Note that as a side effect of this, both postgres and rabbitmq will be started automatically.
+Let's setup a new one, a t2.medium,  Ubuntu 18.04, 20GB, open ports on 80, 22, and 8000 although you can remap Django / gunicorn ports to whatever you want. Then login and do the following. Note that as a side effect of this, both postgres and rabbitmq will be started automatically.
 
     $ sudo apt-get update
-    $ sudo apt install build-essential python3.7-dev  python3.7-tk libxml2 libxml2-dev \ 
-       zlib1g-dev python3-pip rabbitmq-server postgresql postgresql-client
+    $ sudo apt install build-essential python3.7-dev  python3.7-tk libxml2 \
+       libxml2-dev zlib1g-dev python3-pip rabbitmq-server postgresql postgresql-client
+
+Next, you need to install **pipenv** which will allow us to get all the prereqs and to start up a vurtual shell wherein we can run the **cruncher** application. 
+
+    $ python3.7 -m pip install pipenv
+
+You'll also need to add the following to your **.bashrc** file:
+
+    PYTHON_BIN_PATH="$(python3.7 -m site --user-base)/bin"
+    PATH="$PATH:$PYTHON_BIN_PATH"
+
+Then you'll need to pick up these changes either by 1) logging out and back in again or 2) doing 
+the following:
+
+    $ source ~/.bashrc
 
 ### Get cruncher
 
@@ -16,6 +30,34 @@ This is currently maintained in a private repo but I'll push it up over to my gi
 
     ubuntu@ip-172-30-1-157:~/cruncher-master$ ls
     Pipfile  Pipfile.lock  Procfile  cruncher  manage.py
+
+### Run pipenv
+
+Next, let's actually use **pipenv** to install the **hiconet** package and all the prerequisites. This could take a few minutes.
+
+    $ cd ~/cruncher-master
+    $ pipenv install
+
+### Setting Up Postgres
+
+So we'll use **postgres** instead of the built-in **sqlite3** since it performs better. Do the following:
+
+    $ sudo su - postgres
+    postgres@ip-172-30-1-157:~$ psql
+    psql (10.8 (Ubuntu 10.8-0ubuntu0.18.04.1))
+    postgres=# create database django_db;
+    CREATE DATABASE
+    postgres=# create user djdb with password 'djpassword';
+    CREATE ROLE
+    postgres=# alter role djdb set client_encoding to 'utf8';
+    ALTER ROLE
+    postgres=# alter role djdb SET default_transaction_isolation TO 'read committed';
+    ALTER ROLE
+    postgres=# \q
+    postgres@ip-172-30-1-157:~$ exit
+    $
+    
+
 
 
 

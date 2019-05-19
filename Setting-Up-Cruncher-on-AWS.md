@@ -42,7 +42,7 @@ Next, let's actually use **pipenv** to install the **hiconet** package and all t
 
 So we'll use **postgres** instead of the built-in **sqlite3** since it performs better. Do the following:
 
-    $ sudo su - postgres
+    ubuntu@ip-172-30-1-157:~/cruncher-master $ sudo su - postgres
     postgres@ip-172-30-1-157:~$ psql
     psql (10.8 (Ubuntu 10.8-0ubuntu0.18.04.1))
     postgres=# create database django_db;
@@ -82,3 +82,22 @@ You might also go ahead and add the IPv4 number associated with your AWS instanc
         '.herokuapp.com',
         '54.227.124.50',
      ]
+
+### Creating a .env file
+
+In the **cruncher-master** folder create a file in **cruncher-master** called **.env** It can contain the following although it can also contain information relating to the celery module and postgres. 
+
+      ubuntu@ip-172-30-1-157:~/cruncher-master $ more .env
+      DJANGO_SECRET_KEY="blahblah"
+
+### Start Up Some Helpers
+
+This next step allows you to fire up **gunicorn** and **celery** which will handle work in a scalable fashion. Ideally you should put the following into a shell script and use **nohup** to run it or create a service script for management using the **service** tools in Ubuntu. But for now, do the following:
+
+
+    $ gunicorn cruncher.wsgi:application --preload -b 0.0.0.0:8000 &
+    $ celery --without-gossip --without-mingle --without-heartbeat -A cruncher worker -l info &
+
+So now you should be able to now see the interface for the application by aiming a browser at the IPv4 number of your Amazon instance. If this is registered in DNS then you can use the registered host name.
+
+

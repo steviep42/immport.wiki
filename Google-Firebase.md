@@ -14,13 +14,32 @@ You can create new "collections" or access existing ones from the firebase softw
 
      $ pip install firebase-admin
 
-### Allowing Access 
+### Allowing Access To An Existing Project
 
 To use the SDK first requires some activities on the Google Firebase Console to allow access via the SDK installed on your desktop. Here is how to do that. Go to the Firebase Console at https://console.firebase.google.com/ 
-From there you should see your project. If not, you will need to create one. Here is what mine looks like from the console. In this case, I would click "test project" to see more particulars. 1) Click the Projecting Settings icon then 2) click "Service Accounts" and then 3) click "Generate New Private Key". This will prompt you to save a JSON file containing all relevant information for the project. This is not to be published so stash it in a safe place. You will make reference to this file when you access the project from Python. On my Mac, I put it onto my Downloads folder
+From there you should see your project. If not, you will need to create one. Here is what mine looks like from the console. In this case, I would click "test project" to see more particulars. 1) Click the Projecting Settings icon then 2) click "Service Accounts" and then 3) click "Generate New Private Key". This will prompt you to save a JSON file containing all relevant information for the project. This is not to be published so stash it in a safe place. You will make reference to this file when you access the project from Python. On my Mac, I put it onto my Downloads folder. In my case, the name of the file is the following though in your case it will be different depending on your project. 
+
+    test-project-221120-firebase-adminsdk-hvdi9-89d67d6d3e.json
 
 [[https://github.com/steviep42/immport/blob/master/images/fire3.png]]
 
+### Accessing The Project From Python
 
+Okay, now back on your laptop, in my case an Apple, startup Python, IPython or maybe even a Jupyter notebook. This is just for basic testing so there is no specific need for one over the other. So use the following approach to connect:
 
+     (base) Steves-MacBook-Pro:Downloads esteban$ python
+     Python 3.7.1 (default, Dec 14 2018, 13:28:58) 
+     [Clang 4.0.1 (tags/RELEASE_401/final)] :: Anaconda, Inc. on darwin
+     Type "help", "copyright", "credits" or "license" for more information.
+     >>> import firebase_admin
+     >>> from firebase_admin import credentials, firestore
+     >>> cred = credentials.Certificate('/Users/esteban/Downloads/test-project-221120-firebase-adminsdk-  hvdi9-89d67d6d3e.json')
+     >>> default_app = firebase_admin.initialize_app(cred)
+     >>> db = firestore.client()
+     >>> doc_ref = db.collection(u'users').document(u'steve')
+     >>> doc = doc_ref.get()
+     >>> doc
+     <google.cloud.firestore_v1.document.DocumentSnapshot object at 0x10bd888d0>
+     >>> print(u'Document data: {}'.format(doc.to_dict()))
+     Document data: {'first': 'steve', 'last': 'Pitt', 'uname': 'wsp'}
 

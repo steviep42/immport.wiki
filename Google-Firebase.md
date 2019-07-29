@@ -45,3 +45,15 @@ Okay, now back on your laptop, in my case an Apple, startup Python, IPython or m
      >>> print(u'Document data: {}'.format(doc.to_dict()))
      Document data: {'first': 'steve', 'last': 'Pitt', 'uname': 'wsp'}
 
+### More Query Examples
+
+Check the documentation located at https://cloud.google.com/firestore/docs/query-data/queries for various examples and how to generally use the API. The idea is to treat Firestore as the back end for your application and create queries from an app. Obviously, this app might be developed into something that itself is hosted within Google, such as an app fronted by a web front end, but for developmental purposes the Python -> API -> Firebase approach seems to be the way to go. 
+
+
+    >>> docs = users_ref.where(u'first',u'==',u'Mike').stream()
+    >>> for doc in docs:
+    ...     print(u'{} => {}'.format(doc.id, doc.to_dict()))
+    ... 
+    mike => {'uname': 'mkwilson', 'first': 'Mike', 'last': 'Wilson'}
+
+

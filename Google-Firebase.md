@@ -1,5 +1,10 @@
 This page contains some basic information for using Google Firebase which is a NoSQL setup. This can be used in at least two modes: 
 
-1) Web - The first is directly on the web within the Google Cloud console. You can click the "hamburger" icon and then scroll down to Firebase. From there you can create a database (choose Native mode unless you want to bring in some of the older Cloud Store databases). This will allow you to create a "collection" which contains "documents" which contains "fields". 
+## 1) Web
 
-2) From the SDK - You can create new "collections" or access existing ones from the firebase software development kit. This requires installation of the firebase_admin module for Python onto your laptop or desktop environment. I use the conda tool to help manage python on my Apple OSX machine as it doesn't mess with the default version of Python on my laptop. Using conda allows you to maintain any number of virtual environments for varying versions of Python. 
+The first is directly on the web within the Google Cloud console. You can click the "hamburger" icon and then scroll down to Firebase. From there you can create a database (choose Native mode unless you want to bring in some of the older Cloud Store databases). This will allow you to create a "collection" which contains "documents" which contains "fields". Usually, you would not enter in new documents or add new collections by hand. Some type of batch load would be used to deal with lots of data, but if you are just learning how to work with Google Firebase then experimenting with the web interface is useful. 
+
+## 2) From the SDK 
+
+You can create new "collections" or access existing ones from the firebase software development kit. This requires installation of the firebase_admin module for Python onto your laptop or desktop environment. I use the conda tool to help manage python on my Apple OSX machine as it doesn't mess with the default version of Python on my laptop. Using conda allows you to maintain any number of virtual environments for varying versions of Python. Some people use the homebrew package manager but I've always run into problems with that.
+

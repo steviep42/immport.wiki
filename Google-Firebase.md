@@ -27,7 +27,7 @@ This will prompt you to save a JSON file containing all relevant information for
 
 ### Accessing The Project From Python
 
-Okay, now back on your laptop, in my case an Apple, startup Python, IPython or maybe even a Jupyter notebook. This is just for basic testing so there is no specific need for one over the other. So use the following approach to connect:
+Okay, now back on your laptop, in my case an Apple, startup Python, IPython or maybe even a Jupyter notebook. This is just for basic testing so there is no specific need for one over the other. So use the following approach to connect and query the "collection". In this case I'm wanting to find specific information relating to the document named "steve". 
 
      (base) Steves-MacBook-Pro:Downloads esteban$ python
      Python 3.7.1 (default, Dec 14 2018, 13:28:58) 

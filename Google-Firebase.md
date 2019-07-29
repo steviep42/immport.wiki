@@ -17,7 +17,9 @@ You can create new "collections" or access existing ones from the firebase softw
 ### Allowing Access To An Existing Project
 
 To use the SDK first requires some activities on the Google Firebase Console to allow access via the SDK installed on your desktop. Here is how to do that. Go to the Firebase Console at https://console.firebase.google.com/ 
-From there you should see your project. If not, you will need to create one. Here is what mine looks like from the console. In this case, I would click "test project" to see more particulars. 1) Click the Projecting Settings icon then 2) click "Service Accounts" and then 3) click "Generate New Private Key". This will prompt you to save a JSON file containing all relevant information for the project. This is not to be published so stash it in a safe place. You will make reference to this file when you access the project from Python. On my Mac, I put it onto my Downloads folder. In my case, the name of the file is the following though in your case it will be different depending on your project. 
+From there you should see your project. If not, you will need to create one. Here is what mine looks like from the console. In this case, I would click "test project" to see more particulars. 1) Click the Projecting Settings icon then 2) click "Service Accounts" and then 3) click "Generate New Private Key". 
+
+This will prompt you to save a JSON file containing all relevant information for the project. This is not to be published so stash it in a safe place. You will make reference to this file when you access the project from Python. On my Mac, I put it onto my Downloads folder. In my case, the name of the file is the following though in your case it will be different depending on your project. 
 
     test-project-221120-firebase-adminsdk-hvdi9-89d67d6d3e.json
 

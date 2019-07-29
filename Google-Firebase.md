@@ -19,6 +19,7 @@ $ pip install firebase-admin
 To use the SDK first requires some activities on the Google Firebase Console to allow access via the SDK installed on your desktop. Here is how to do that. Go to the Firebase Console at https://console.firebase.google.com/ 
 From there you should see your project. If not, you will need to create one. Here is what mine looks like from the console. In this case, I would click "test project" to see more particulars. 
 
+[[https://github.com/steviep42/immport/blob/master/images/fire3.png]]
 
 
 

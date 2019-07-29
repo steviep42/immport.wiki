@@ -10,5 +10,16 @@ As an example, here is a screen shot of a trivial "database" in Firebase that tr
 
 ## 2) From the SDK 
 
-You can create new "collections" or access existing ones from the firebase software development kit. This requires installation of the firebase_admin module for Python onto your laptop or desktop environment. I use the conda tool to help manage python on my Apple OSX machine as it doesn't mess with the default version of Python on my laptop. Using conda allows you to maintain any number of virtual environments for varying versions of Python. Some people use the homebrew package manager but I've always run into problems with that.
+You can create new "collections" or access existing ones from the firebase software development kit. This requires installation of the firebase_admin module for Python onto your laptop or desktop environment. I use the conda tool to help manage python on my Apple OSX machine as it doesn't mess with the default version of Python on my laptop. Using conda allows you to maintain any number of virtual environments for varying versions of Python. Some people use the homebrew package manager but I've always run into problems with that. If you are using conda it turns out that the firebase_admin is not packaged into any of the conda channels (not a surprise) so just use pip to install this. Of course, make sure you have already activated an appropriate conda environment. 
+
+$ pip install firebase-admin
+
+### Allowing Access 
+
+To use the SDK first requires some activities on the Google Firebase Console to allow access via the SDK installed on your desktop. Here is how to do that. Go to the Firebase Console at https://console.firebase.google.com/ 
+From there you should see your project. If not, you will need to create one. Here is what mine looks like from the console. In this case, I would click "test project" to see more particulars. 
+
+
+
+
 

@@ -2,7 +2,9 @@ This page contains some basic information for using Google Firebase which is a N
 
 ## 1) Web
 
-The first is directly on the web within the Google Cloud console. You can click the "hamburger" icon and then scroll down to Firebase. From there you can create a database (choose Native mode unless you want to bring in some of the older Cloud Store databases). This will allow you to create a "collection" which contains "documents" which contains "fields". Usually, you would not enter in new documents or add new collections by hand. Some type of batch load would be used to deal with lots of data, but if you are just learning how to work with Google Firebase then experimenting with the web interface is useful. 
+The first is directly on the web within the Google Cloud console. You can click the "hamburger" icon and then scroll down to Firebase. From there you can create a database (choose Native mode unless you want to bring in some of the older Cloud Store databases). This will allow you to create a "collection" which contains "documents" which contains "fields". Usually, you would not enter in new documents or add new collections by hand. Some type of batch load would be used to deal with lots of data, but if you are just learning how to work with Google Firebase then experimenting with the web interface is useful. As an example, here is a screen shot of a trivial "database" in Firebase that tracks users. The way this works is that there is a "collection" of "users" each of which has a "document" name that in turn has a number of "fields". Note that each document need not have the same number of type of fields as another but frequently there are similarities if not identities. 
+
+[[https://github.com/steviep42/immport/blob/master/images/fire1.png]]
 
 ## 2) From the SDK 
 

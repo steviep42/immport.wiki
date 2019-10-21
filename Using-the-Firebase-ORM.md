@@ -7,7 +7,7 @@ Login to Google Cloud and proceed to the Firebase console associated with your a
 [[https://github.com/steviep42/immport/blob/master/images/gfb.png]]
 
 
-So this will prompt you to select an existing project which is Google's way of encapsulating activity into an administrative entity for accounting and grouping. This is not a container like a "docker" image. It's just administrative. You can see here that I've created a project called **orm-test-example** under which I want to create a Firebase database. 
+So this will prompt you to select an existing project which is Google's way of encapsulating activity into an administrative entity for accounting and grouping. This is not a container like a "docker" image. It's just administrative. You can see here that I've created a project called **orm-test-example** under which I want to create a Firebase database. You could also create a new project here if you wanted. After the process has completed you will be taken to the Firestore console for the project. You will need to download the .json file that will let you access it via Python from your desktop or laptop. From the console you would hit the **Settings** wheel, then select **Users And Permissions*, and then **Service Accounts**. Note that the bottom of the screen is a button that says **Generate New Private Key** which you should push. 
 
 [[https://github.com/steviep42/immport/blob/master/images/createproj.png]]
 

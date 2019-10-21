@@ -12,7 +12,6 @@ So this will prompt you to select an existing project which is Google's way of e
 [[https://github.com/steviep42/immport/blob/master/images/createproj.png]]
 
 
-
 You can work with existing projects as long as you have the necessary credentials in the form of a .json file that the Python firebase-admin package uses to establish a programmatic connection. You can see here that I've already created a project called "orm-test-example".
 
 

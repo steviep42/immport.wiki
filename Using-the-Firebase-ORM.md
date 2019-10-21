@@ -21,8 +21,9 @@ Once the process is completed you will be prompted to hit a "continue" button wh
 [[https://github.com/steviep42/immport/blob/master/images/projcomplete.png]]
 
 You will be prompted once again to generate the key which will then be downloaded to your local hard drive. Keep this safe:
-
-<img src="https://github.com/steviep42/immport/blob/master/images/gk.png" width="350">
+<center>
+<img src="https://github.com/steviep42/immport/blob/master/images/gk.png" width="450">
+</center>
 
 Once this has been downloaded you can see that it is just a .json file called, in this case:
 

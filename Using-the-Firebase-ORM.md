@@ -15,9 +15,9 @@ So this will prompt you to select an existing project which is Google's way of e
 You can work with existing projects as long as you have the necessary credentials in the form of a .json file that the Python firebase-admin package uses to establish a programmatic connection. You can see here that I've already created a project called "orm-test-example".
 
 
-## Creating A New Project
+## Getting The Keys To Your Project
 
-If I wanted to create a new project I would just hit the down area next to the project name and select "New Project" in the upper right. Should you choose this route then supply a name to complete the creation. Once the process is completed you will be prompted to hit a "continue" button which will take you to the Firebase console for your project.
+Once the process is completed you will be prompted to hit a "continue" button which will take you to the Firebase console for your project.
 
 [[https://github.com/steviep42/immport/blob/master/images/projcomplete.png]]
 

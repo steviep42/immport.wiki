@@ -11,7 +11,9 @@ Login to Google Cloud and proceed to the Firebase console associated with your a
 
 So this will prompt you to select an existing project which is Google's way of encapsulating activity into an administrative entity for accounting and grouping. This is not a container like a "docker" image. It's just administrative. You can see here that I've created a project called **orm-test-example** under which I want to create a Firebase database. You could also create a new project here if you wanted. 
 
-[[https://github.com/steviep42/immport/blob/master/images/createproj.png]]
+<center>
+<img src="https://github.com/steviep42/immport/blob/master/images/createproj.png" width="450">
+</center>
 
 
 ## Getting The Keys To Your Project

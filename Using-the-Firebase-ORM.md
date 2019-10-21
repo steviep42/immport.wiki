@@ -1,6 +1,6 @@
 This is an overview of what is involved in creating Firebase collections using one of the Google Firebase ORMs found at https://pypi.org/project/firebase-orm/ It appears to be fairly straightforward and should allow for creation of collections and sub collections on Firebase. There are some procedural issues that must be attended to such as creating a project within the Google console although that can also be created as you create the database. It can be a bit confusing. 
 
-This page is something of a repetition of [this page](https://github.com/steviep42/immport/wiki/Google-Firebase) here on the Wiki but I wanted to put everything in one place to avoid cross referencing things too much. 
+This page is something of a repetition of [this page](https://github.com/steviep42/immport/wiki/Google-Firebase) here on the Wiki but I wanted to put everything in one place to avoid cross referencing things too much. Also, the more I experiment with the Google Cloud Console, I find short cuts and quicker ways to do things. 
 
 ## Creating a Firebase Project Database
 

@@ -4,3 +4,6 @@ This is an overview of what is involved in creating Firebase collections using o
 
 Proceed to the GCP console associated with your account. Then hit the "hamburger" icon to go to Firebase. At the top of the browser window you will see something like the following:
 
+[[https://github.com/steviep42/immport/blob/master/images/dboard.png]]
+
+

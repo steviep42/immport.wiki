@@ -1,4 +1,4 @@
-This is an overview of what is involved in creating Firebase collections using one of the Google Firebase ORMs found at https://pypi.org/project/firebase-orm/ It appears to be fairly straightforward and should allow for creation of collections and sub collections on Firebase. There are some procedural issues that must be attended to such as creating a project within the Google console. 
+This is an overview of what is involved in creating Firebase collections using one of the Google Firebase ORMs found at https://pypi.org/project/firebase-orm/ It appears to be fairly straightforward and should allow for creation of collections and sub collections on Firebase. There are some procedural issues that must be attended to such as creating a project within the Google console although that can also be created as you create the database. It can be a bit confusing. 
 
 ## Managing Projects
 
@@ -17,8 +17,8 @@ You can work with existing projects as long as you have the necessary credential
 
 ## Creating A New Project
 
-If I wanted to create a new project I would just hit the down area next to the project name and select "New Project" in the upper right. Should you choose this route then supply a name to complete the creation. Once the process is completed you will be prompted to hit a "continue" button which will take you to the Firebase console.
+If I wanted to create a new project I would just hit the down area next to the project name and select "New Project" in the upper right. Should you choose this route then supply a name to complete the creation. Once the process is completed you will be prompted to hit a "continue" button which will take you to the Firebase console for your project.
 
-[[https://github.com/steviep42/immport/blob/master/images/gfb.png]]
+[[https://github.com/steviep42/immport/blob/master/images/projcomplete.png]]
 
 

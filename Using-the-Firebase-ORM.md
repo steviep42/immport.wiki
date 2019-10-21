@@ -4,7 +4,7 @@ This is an overview of what is involved in creating Firebase collections using o
 
 Login to Google Cloud and proceed to the Firebase console associated with your account. The URL, at least as of right now, is https://console.firebase.google.com/ This is a fairly straightforward method of creating a new database (albeit it a NoSQL one). Just click the the "+" icon to create a new database. 
 
-[[https://github.com/steviep42/immport/blob/master/images/dboard.png]]
+[[https://github.com/steviep42/immport/blob/master/images/gfb.png]]
 
 
 So this will prompt you to select an existing project which is Google's way of encapsulating activity into an administrative entity for accounting and grouping. This is not a container like a "docker" image. It's just administrative. You can see here that I've created a project called **orm-test-example** under which I want to create a Firebase database. 

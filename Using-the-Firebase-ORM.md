@@ -22,7 +22,7 @@ Once the process is completed you will be prompted to hit a "continue" button wh
 
 You will be prompted once again to generate the key which will then be downloaded to your local hard drive. Keep this safe:
 
-[[https://github.com/steviep42/immport/blob/master/images/gk.png]]
+<img src="https://github.com/steviep42/immport/blob/master/images/gk.png" width="150">
 
 Once this has been downloaded you can see that it is just a .json file called, in this case:
 

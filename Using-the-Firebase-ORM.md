@@ -18,7 +18,7 @@ So this will prompt you to select an existing project which is Google's way of e
 
 ## Getting The Keys To Your Project
 
-Once the process is completed you will be prompted to hit a "continue" button which will take you to the Firebase console for the newly created project. To access it programmatically, you will then need to download the .json file that will let you access it via Python from your desktop or laptop. From the console you would hit the **Settings** wheel, then select **Users And Permissions*, and then **Service Accounts**. Note that the bottom of the screen is a button that says **Generate New Private Key** which you should push. 
+Once the process is completed you will be prompted to hit a "continue" button which will take you to the Firebase console for the newly created project. To access it programmatically, you will then need to download the .json file that will let you access it via Python from your desktop or laptop. From the console you would hit the **Settings** wheel, then select **Users And Permissions**, and then **Service Accounts**. Note that the bottom of the screen is a button that says **Generate New Private Key** which you should push. 
 
 [[https://github.com/steviep42/immport/blob/master/images/projcomplete.png]]
 

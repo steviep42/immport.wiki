@@ -24,7 +24,11 @@ You will be prompted once again to generate the key which will then be downloade
 
 [[https://github.com/steviep42/immport/blob/master/images/gk.png]]
 
-Once this has been downloaded you can see that it is just a .json file. Note that this is redacted for security.
+Once this has been downloaded you can see that it is just a .json file called, in this case:
+
+       orm-test-example-firebase-adminsdk-hp4wr-36bd2f957f.json
+
+Note that the file's content is redacted for security. The actual one will have a private key content field.
 
        {
         "type": "service_account",

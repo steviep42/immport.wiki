@@ -2,9 +2,11 @@ This is an overview of what is involved in creating Firebase collections using o
 
 ## Managing Projects
 
-Login to Google Cloud and proceed to the Firebase console associated with your account. The URL, at least as of right now, is https://console.firebase.google.com/ 
+Login to Google Cloud and proceed to the Firebase console associated with your account. The URL, at least as of right now, is https://console.firebase.google.com/ This is a fairly straightforward method of creating a new database (albeit it a NoSQL one). Just click the the "+" icon to create a new database. So this will prompt you to select an existing project which is Google's way of encapsulating activity into an administrative entity for accounting and grouping. This is not a container like a "docker" image. It's just administrative. You can see here that I've created a project called **orm-test-example** under which I want to create a Firebase database. 
 
-Then hit the "hamburger" icon to go to Firebase. At the top of the browser window you will see something like the following. Click the down arrow to create a new project if desired. You can work with existing projects as long as you have the necessary credentials in the form of a .json file that the Python firebase-admin package uses to establish a programmatic connection. You can see here that I've already created a project called "orm-test-example".
+
+
+You can work with existing projects as long as you have the necessary credentials in the form of a .json file that the Python firebase-admin package uses to establish a programmatic connection. You can see here that I've already created a project called "orm-test-example".
 
 [[https://github.com/steviep42/immport/blob/master/images/dboard.png]]
 

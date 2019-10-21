@@ -24,3 +24,17 @@ You will be prompted once again to generate the key which will then be downloade
 
 [[https://github.com/steviep42/immport/blob/master/images/gk.png]]
 
+Once this has been downloaded you can see that it is just a .json file. Note that this is redacted for security.
+
+       {
+        "type": "service_account",
+        "project_id": "orm-test-example",
+        "private_key_id": "36b08b39jfi7fb81340e8be41dae5kjf98627c0f9d0",
+        "private_key": "-----BEGIN PRIVATE 
+        "client_email": "firebase-adminsdk-phhjtu@orm-fest-example.miam.gserviceaccount.com",
+        "client_id": "114617103037052590612",
+        "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+        "token_uri": "https://oauth2.googleapis.com/token",
+        "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+        "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-hp4
+      }

@@ -6,7 +6,9 @@ Proceed to the GCP console associated with your account. Then hit the "hamburger
 
 [[https://github.com/steviep42/immport/blob/master/images/dboard.png]]
 
-If I wanted to create a new project I would just hit the down area next to the project name and select
+## Creating A New Project
+
+If I wanted to create a new project I would just hit the down area next to the project name and select "New Project" in the upper right. Should you choose this route then supply a name to complete the creation. 
 
 [[https://github.com/steviep42/immport/blob/master/images/cp.png]]
 

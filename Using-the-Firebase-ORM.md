@@ -12,6 +12,6 @@ Then hit the "hamburger" icon to go to Firebase. At the top of the browser windo
 
 If I wanted to create a new project I would just hit the down area next to the project name and select "New Project" in the upper right. Should you choose this route then supply a name to complete the creation. 
 
-[[https://github.com/steviep42/immport/blob/master/images/cp.png]]
+[[https://github.com/steviep42/immport/blob/master/images/gfb.png]]
 
 

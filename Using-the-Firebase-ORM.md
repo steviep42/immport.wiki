@@ -31,7 +31,7 @@ Once this has been downloaded you can see that it is just a .json file called, i
 
        orm-test-example-firebase-adminsdk-hp4wr-36bd2f957f.json
 
-Note that the file's content is redacted for security. The actual one will have a private key content field.
+Note that the file's content is redacted for security. The actual one will have a private key content field that actually works to access the project. Keep in mind that our project is currently empty and has no collections whatsoever. We could create stuff if we wanted. 
 
        {
         "type": "service_account",

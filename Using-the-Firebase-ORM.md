@@ -18,7 +18,7 @@ You can work with existing projects as long as you have the necessary credential
 
 ## Creating A New Project
 
-If I wanted to create a new project I would just hit the down area next to the project name and select "New Project" in the upper right. Should you choose this route then supply a name to complete the creation. 
+If I wanted to create a new project I would just hit the down area next to the project name and select "New Project" in the upper right. Should you choose this route then supply a name to complete the creation. Once the process is completed you will be prompted to hit a "continue" button which will take you to the Firebase console.
 
 [[https://github.com/steviep42/immport/blob/master/images/gfb.png]]
 
